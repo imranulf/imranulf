@@ -1,6 +1,6 @@
 ### Hey, I'm Imran 👋
 
-AI Software Engineer based in Helsinki, Finland, finishing my M.Sc. in Artificial Intelligence at the University of Jyväskylä. I build full-stack AI applications — from LLM orchestration and knowledge graphs on the backend to polished, accessible interfaces on the frontend.
+AI Software Engineer based in Jyväskylä, Finland, finishing my M.Sc. in Artificial Intelligence at the University of Jyväskylä. I build full-stack AI applications — from LLM orchestration and knowledge graphs on the backend to polished, accessible interfaces on the frontend.
 
 Before moving into software engineering, I spent 10 years in enterprise IT and banking operations (PCI DSS, system administration, data reporting), which shaped how I think about security, reliability, and building things that actually work in production.
 
